@@ -1,0 +1,8 @@
+{
+  "name": "ajay-job-hunt",
+  "owner": {"name": "Ajay Badugu"},
+  "plugins": [
+    {"name": "daily-job-hunt-ajay", "source": "./plugins/daily-job-hunt-ajay", "description": "Daily LinkedIn + Gmail job hunt for Ajay (USA)"},
+    {"name": "jd-resume-tailor-ajay", "source": "./plugins/jd-resume-tailor-ajay", "description": "Tailor Ajay's resume to a JD, 1-page PDF, Gmail draft"}
+  ]
+}
